@@ -1,6 +1,6 @@
 ### What is the token model?
 
-**Projects are raising money by creating and then selling their own tokens** through crowdfunding on a blockchain. At first glance this just looks like a new way to raise money, much like how a normal company issues and sells stock to raise capital. At second glance it goes far beyond that [Fred Ehrsam, Aug 1, 2016](https://blog.coinbase.com/app-coins-and-the-dawn-of-the-decentralized-business-model-8b8c951e734f)
+**Projects are raising money by creating and then selling their own tokens** through crowdfunding on a blockchain. At first glance this just looks like a new way to raise money, much like how a normal company issues and sells stock to raise capital. At second glance it goes far beyond that. ([Fred Ehrsam, Aug 1, 2016](https://blog.coinbase.com/app-coins-and-the-dawn-of-the-decentralized-business-model-8b8c951e734f))
 
 There are a few key components to these tokens:
 - They are the currency that is used in the app itself.
