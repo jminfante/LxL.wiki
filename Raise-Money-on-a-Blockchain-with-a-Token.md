@@ -1,4 +1,4 @@
-###What is the token model?
+### What is the token model?
 
 **Projects are raising money by creating and then selling their own tokens** through crowdfunding on a blockchain. At first glance this just looks like a new way to raise money, much like how a normal company issues and sells stock to raise capital. At second glance it goes far beyond that.
 
