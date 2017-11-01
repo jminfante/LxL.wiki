@@ -1,5 +1,4 @@
-Conceptualización del modelo de negocio de LxL!
-
-Búsqueda del modelo de negocio.
+**What is Ethereum?**
+According to the Ethereum website, “Ethereum is a decentralized platform that runs smart contracts.” .
 
 Ethereum Reading List For Prospective Dapp Developers
